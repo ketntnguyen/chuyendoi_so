@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyển đổi số - Viettel Networks</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #b30000, #ff3b3b);
+      color: white;
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 52px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 22px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      padding: 15px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      z-index: 999;
+    }
+
+    nav .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #b30000;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      color: #b30000;
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #b30000;
+      margin-bottom: 15px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat-box {
+      background: linear-gradient(135deg, #b30000, #ff4d4d);
+      color: white;
+      padding: 40px 20px;
+      border-radius: 18px;
+    }
+
+    .stat-box h3 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: white;
+      text-align: center;
+      border-radius: 24px;
+      padding: 70px 30px;
+    }
+
+    .cta h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: #ff3b3b;
+      border: none;
+      color: white;
+      padding: 16px 36px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+
+    .author {
+      margin-top: 15px;
+      font-size: 15px;
+      color: #ddd;
+    }
+
+    @media(max-width: 768px) {
+      header h1 {
+        font-size: 36px;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">VIETTEL NETWORKS</div>
+    <ul>
+      <li><a href="#tongquan">Tổng quan</a></li>
+      <li><a href="#giaiphap">Giải pháp</a></li>
+      <li><a href="#ketqua">Kết quả</a></li>
+      <li><a href="#lienhe">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Digital Transformation" style="width:100%; max-height:420px; object-fit:cover; border-radius:24px; margin-bottom:30px; box-shadow:0 10px 30px rgba(0,0,0,0.25);">
+    <h1>CHUYỂN ĐỔI SỐ</h1>
+    <p>Kiến tạo doanh nghiệp số hiện đại, tối ưu vận hành và nâng cao trải nghiệm khách hàng bằng công nghệ số và AI.</p>
+    <div class="author">
+      Tác giả: Phan Đăng Khiêm | Đơn vị: Phòng PC&KSNB
+    </div>
+  </header>
+
+  <section id="tongquan">
+    <div class="section-title">
+      <h2>Tổng quan chuyển đổi số</h2>
+      <p>Xu hướng tất yếu trong thời đại công nghệ và dữ liệu.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=800&auto=format&fit=crop" alt="Dashboard" style="width:100%; border-radius:14px; margin-bottom:18px;">
+        <h3>Cloud & AI</h3>
+        <p>Triển khai nền tảng Cloud và AI nhằm tăng tốc xử lý và tối ưu tài nguyên.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="AI" style="width:100%; border-radius:14px; margin-bottom:18px;">
+        <h3>Số hóa quy trình</h3>
+        <p>Tự động hóa quy trình vận hành, giảm thao tác thủ công và nâng cao hiệu quả xử lý công việc.</p>
+      </div>
+      <div class="card">
+        <h3>Số hóa quy trình</h3>
+        <p>Tự động hóa quy trình vận hành, giảm thao tác thủ công và nâng cao hiệu quả xử lý công việc.</p>
+      </div>
+
+      <div class="card">
+        <h3>Ứng dụng AI</h3>
+        <p>Ứng dụng AI để phân tích dữ liệu, hỗ trợ ra quyết định và nâng cao chất lượng dịch vụ.</p>
+      </div>
+
+      <div class="card">
+        <h3>Dữ liệu tập trung</h3>
+        <p>Xây dựng nền tảng dữ liệu tập trung giúp quản trị hiệu quả và chính xác hơn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="giaiphap">
+    <div class="section-title">
+      <h2>Giải pháp trọng tâm</h2>
+      <p>Định hướng phát triển doanh nghiệp số bền vững.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Cloud & AI</h3>
+        <p>Triển khai nền tảng Cloud và AI nhằm tăng tốc xử lý và tối ưu tài nguyên.</p>
+      </div>
+
+      <div class="card">
+        <h3>Dashboard KPI</h3>
+        <p>Theo dõi dữ liệu theo thời gian thực giúp lãnh đạo ra quyết định nhanh chóng.</p>
+      </div>
+
+      <div class="card">
+        <h3>Bảo mật số</h3>
+        <p>Tăng cường an toàn thông tin và kiểm soát truy cập trên môi trường số.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ketqua">
+    <div class="section-title">
+      <h2>Kết quả kỳ vọng</h2>
+      <p>Hiệu quả rõ rệt trong vận hành và trải nghiệm khách hàng.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <h3>85%</h3>
+        <p>Quy trình được số hóa</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>30%</h3>
+        <p>Giảm thời gian xử lý</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>25%</h3>
+        <p>Tăng năng suất lao động</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>20%</h3>
+        <p>Tăng mức độ hài lòng khách hàng</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:40px 10%;">
+    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1400&auto=format&fit=crop" alt="Technology" style="width:100%; border-radius:24px; box-shadow:0 10px 30px rgba(0,0,0,0.15);">
+  </section>
+
+  <section class="cta" id="lienhe">
+    <h2>Cùng nhau chuyển đổi số để dẫn đầu</h2>
+    <p>Đổi mới hôm nay – Bứt phá ngày mai cùng Viettel Networks.</p>
+    <button>Khám phá ngay</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Viettel Networks - Digital Transformation</p>
+    <div class="author">
+      Tác giả: Phan Đăng Khiêm | Phòng PC&KSNB
+    </div>
+  </footer>
+
+</body>
+</html>
